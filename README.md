@@ -60,6 +60,9 @@ mysite-cli crt my-app
 mysite-cli create my-api -f koa
 mysite-cli create my-api -f koa_mysql
 mysite-cli create my-web -f uniapp
+mysite-cli create my-site -f vue_tpl
+mysite-cli create my-admin -f vue_cms
+mysite-cli create my-backend -f fastapi_tpl
 ```
 
 > `koa_mysql` 会兼容映射到 Koa + MySQL 模板；`koa` 会继续进入 MongoDB / MySQL 二级选择。
@@ -68,6 +71,9 @@ mysite-cli create my-web -f uniapp
 
 | 类型 | 模板 | 版本 | 仓库 |
 | --- | --- | --- | --- |
+| 后端模板 | FastApi Tpl | 默认分支 | `git@codeup.aliyun.com:6a334912ebc01644c579b605/template-start/fastapi-backend.git` |
+| 前端模板 | Vue Tpl | master | `git@gitee.com:nppe6/vue-starter.git` |
+| 前端模板 | Vue Cms | admin | `git@gitee.com:nppe6/vue-starter.git` |
 | 后端模板 | Express | 默认版本 | `https://gitee.com/nppe6/express-template.git` |
 | 后端模板 | Koa | MongoDB | `https://gitee.com/nppe6/koa-template.git` |
 | 后端模板 | Koa | MySQL | `https://gitee.com/nppe6/koa-mysql-template.git` |
@@ -82,7 +88,8 @@ mysite-cli create my-web -f uniapp
 ```text
 mysite-cli create my-app
   ├─ 请选择你要创建的项目类型：Backend / Frontend
-  ├─ 请选择具体模板：Express / Koa / UniApp
+  ├─ Backend：FastApi Tpl / Hono / Express / Koa
+  ├─ Frontend：UniApp / Vue Tpl / Vue Cms
   └─ 如果选择 Koa：MongoDB / MySQL
 ```
 

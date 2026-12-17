@@ -36,6 +36,12 @@ module.exports = {
       label: 'Backend',
       templates: [
         {
+          name: 'fastapi_tpl',
+          label: 'FastApi Tpl',
+          url: 'git@codeup.aliyun.com:6a334912ebc01644c579b605/template-start/fastapi-backend.git',
+          packageManager: 'uv'
+        },
+        {
           name: 'hono',
           label: 'Hono',
           url: 'https://gitee.com/nppe6/hono-starter.git'
@@ -71,17 +77,17 @@ module.exports = {
           name: 'uniapp',
           label: 'UniApp',
           url: 'https://gitee.com/nppe6/uni-template-ts.git'
+        },
+        {
+          name: 'vue_tpl',
+          label: 'Vue Tpl',
+          url: 'git@gitee.com:nppe6/vue-starter.git#master'
+        },
+        {
+          name: 'vue_cms',
+          label: 'Vue Cms',
+          url: 'git@gitee.com:nppe6/vue-starter.git#admin'
         }
-        // {
-        //   name: 'vue_front',
-        //   label: 'Vue Front',
-        //   url: 'git@gitee.com:nppe6/naive-pro.git'
-        // },
-        // {
-        //   name: 'vue_cms',
-        //   label: 'Vue CMS',
-        //   url: 'git@gitee.com:nppe6/naive-admin-pro.git'
-        // },
         // {
         //   name: 'electron',
         //   label: 'Electron',
